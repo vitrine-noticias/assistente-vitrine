@@ -1,0 +1,20 @@
+# Skills da VITRINE — índice
+
+Cofre de backup das skills do assistente da revista VITRINE. Se a conta for perdida, tudo se recupera daqui.
+Índice atualizado em 26/12/2026.
+
+| Skill | O que faz |
+|---|---|
+| `vitrine_publicacao` | Operação da revista: formatos oficiais, checklist de publicação, vigia de comentários e rotinas da VITRINE. |
+| `find-skills` | Busca, avalia e instala skills do catálogo skills.sh (instalações, fonte e qualidade antes de entrar). |
+| `ffmpeg` | Produção e edição de vídeo com FFmpeg (cortes, montagem, conversão e conferência de arquivo). |
+| `ffmpeg-captions-subtitles` | Transcrição e legendas com Whisper/FFmpeg — na casa, legenda só na fala, nunca na música. |
+| `hyperframes-animation` | Animação HTML→vídeo: base dos formatos vídeo de papel e vídeo de letra. |
+| `cinematic-skill` | Documentários cinematográficos narrados, montados em código: mapas, fotos de arquivo, contadores e carimbos caindo na palavra da narração. Nome de pedido: VÍDEO CINEMATOGRÁFICO. |
+| `obviously-awesome` | Posicionamento: o que o produto é, pra quem é e contra o quê ele compete (April Dunford). |
+| `storybrand-messaging` | Mensagem clara da marca: one-liner, site e e-mails com o cliente como herói (Donald Miller). |
+| `hundred-million-offers` | Ofertas irresistíveis: valor, bônus, garantia, escassez e nome do pacote (Alex Hormozi). |
+| `contagious` | Por que as pessoas compartilham: moeda social, gatilhos, emoção e histórias (Jonah Berger). |
+| `made-to-stick` | Ideias que colam: simples, inesperadas, concretas, críveis, emocionais e em história (irmãos Heath). |
+| `scorecard-marketing` | Quiz/scorecard que qualifica o comprador e gera lead em vez de PDF esquecido. |
+| `predictable-revenue` | Prospecção B2B: separar quem prospecta de quem fecha e encher o funil (Aaron Ross). |

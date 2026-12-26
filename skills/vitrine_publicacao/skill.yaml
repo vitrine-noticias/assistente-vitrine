@@ -1,0 +1,8 @@
+name: vitrine_publicacao
+title: Produção e publicação da VITRINE
+description: Traz pauta quente provada da revista VITRINE, prepara data comemorativa antes do dia, inventaria e corta vídeo, monta capa, manchete, formato retrato, Modelo 30, Reels e modelo TikTok na ordem e nas medidas que o usuário ditou, separa as contas de cada operação, fecha o pacote de aprovação conferindo destino e rota antes de publicar ou agendar no Facebook, Instagram, TikTok ou YouTube e responde os comentários da Página sem deixar a vigia muda.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

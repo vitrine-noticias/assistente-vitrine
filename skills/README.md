@@ -1,7 +1,7 @@
 # Skills da VITRINE — índice
 
 Cofre de backup das skills do assistente da revista VITRINE. Se a conta for perdida, tudo se recupera daqui.
-Índice atualizado em 26/12/2026.
+Índice atualizado em 27/12/2026.
 
 | Skill | O que faz |
 |---|---|
@@ -11,6 +11,7 @@ Cofre de backup das skills do assistente da revista VITRINE. Se a conta for perd
 | `ffmpeg-captions-subtitles` | Transcrição e legendas com Whisper/FFmpeg — na casa, legenda só na fala, nunca na música. |
 | `hyperframes-animation` | Animação HTML→vídeo: base dos formatos vídeo de papel e vídeo de letra. |
 | `cinematic-skill` | Documentários cinematográficos narrados, montados em código: mapas, fotos de arquivo, contadores e carimbos caindo na palavra da narração. Nome de pedido: VÍDEO CINEMATOGRÁFICO. |
+| `youtube-agent-skill` | Pacote com 11 comandos pro canal do YouTube (Jake Schincariol, MIT): yt-script (roteiro com 21 fórmulas de gancho e nota do gancho), yt-package (título + capa conferidos juntos), yt-edit (lista de cortes pela transcrição), yt-retention (onde o público sai do vídeo), yt-shorts (cortador de Shorts), yt-viral (motor de viralização do nicho), yt-seo, yt-chapters, yt-comment, yt-plan (semana planejada) e yt-audit (auditoria do canal). Instalada em 27/12/2026 com OK do dono; scripts revisados e nenhum executado na instalação. |
 | `obviously-awesome` | Posicionamento: o que o produto é, pra quem é e contra o quê ele compete (April Dunford). |
 | `storybrand-messaging` | Mensagem clara da marca: one-liner, site e e-mails com o cliente como herói (Donald Miller). |
 | `hundred-million-offers` | Ofertas irresistíveis: valor, bônus, garantia, escassez e nome do pacote (Alex Hormozi). |

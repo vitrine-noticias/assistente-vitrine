@@ -1,0 +1,16 @@
+# GitHub Pages: publicar so a pagina de privacidade e o README.
+# As pastas de backup (skills, ECC, Craft Anything, tecnicas e regras)
+# contem arquivos com sintaxe de outras ferramentas que quebram o Jekyll.
+exclude:
+  - ecc
+  - craft-anything
+  - skills
+  - tecnicas
+  - regras
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
